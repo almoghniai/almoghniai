@@ -1,0 +1,42 @@
+{
+  "name": "almoghniai",
+  "description": "مكتبة سمات (SKILL.md) وأنماط تطبيق المغني المتوافقة مع Claude Desktop",
+  "version": "1.0.0",
+  "owner": {
+    "name": "almoghniai",
+    "url": "https://github.com/almoghniai"
+  },
+  "metadata": {
+    "description": "مكتبة سمات (SKILL.md) وأنماط تطبيق المغني المتوافقة مع Claude Desktop",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "benefits-status-card",
+      "description": "تستخلص أهم ثلاث فوائد من النص أو الدرس وتصوغها في بطاقة طولية 9:16 لحالات الواتساب، بخطي المراعي وأميري وخلفية مولَّدة بالذكاء الاصطناعي تعلوها طبقة لونية متدرجة، مع تصديرها صورة PNG.",
+      "version": "1.0.0",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/benefits-status-card"
+      ],
+      "tags": [
+        "فوائد",
+        "واتساب",
+        "بطاقة",
+        "تصميم",
+        "خطوط جوجل"
+      ]
+    },
+    {
+      "name": "smh-jdydh",
+      "description": "```json { \"assistant_message\": \"صممتُ لك سمة جديدة تمامًا بعنوان «فوائد الحالات: بطاقة الواتساب (9:16)» مخصصة لإخراج الفوائد في بطاقة عمودية أنيقة بنسبة أبعاد 9:16 تناسب حالات الواتساب وإنستغرام وسناب شات. \\n\\nتعتمد السم",
+      "version": "1.0.0",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/سمة-جديدة"
+      ]
+    }
+  ]
+}
