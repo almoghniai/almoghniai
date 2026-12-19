@@ -1,0 +1,220 @@
+{
+  "app": "almoghni-visual-template",
+  "name": "جبلي غامق",
+  "theme": "oasis",
+  "textSize": 19,
+  "fonts": {
+    "heading": "google:Tajawal",
+    "subheading": "google:Noto Kufi Arabic",
+    "tabs": "google:Almarai",
+    "tabsSize": 14,
+    "app": "google:Amiri",
+    "reading": "google:Amiri"
+  },
+  "visualLab": {
+    "schema": 2,
+    "buttons": {
+      "fill": "#c1c197",
+      "fillAlpha": 100,
+      "text": "#1c1611",
+      "textAlpha": 100,
+      "secondaryFill": "#6f7608",
+      "secondaryFillAlpha": 100,
+      "secondaryText": "#ffffff",
+      "secondaryTextAlpha": 100,
+      "secondaryBorder": "#ffffff",
+      "secondaryBorderAlpha": 100,
+      "secondaryWidth": 1
+    },
+    "background": {
+      "mode": "solid",
+      "color": "#282821",
+      "alpha": 100,
+      "angle": 341,
+      "count": 3,
+      "colors": [
+        "#282821",
+        "#293f15",
+        "#48483b",
+        "#d4d4b7",
+        "#c8c8a3"
+      ],
+      "alphas": [
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "imageUrl": "/visual-background/bg-5af6f9b46da9d149.png?v=1797695232",
+      "imageOpacity": 10,
+      "imageFit": "contain",
+      "imageSize": 100,
+      "imageBlur": 0
+    },
+    "containers": {
+      "light": {
+        "fill": "#48483b",
+        "fillAlpha": 100,
+        "border": "#d4d4b7",
+        "borderAlpha": 35,
+        "width": 1
+      },
+      "mid": {
+        "fill": "#293f15",
+        "fillAlpha": 49,
+        "border": "#4f7a28",
+        "borderAlpha": 19,
+        "width": 1
+      },
+      "dark": {
+        "fill": "#48483b",
+        "fillAlpha": 100,
+        "border": "#809f64",
+        "borderAlpha": 100,
+        "width": 1
+      },
+      "header": {
+        "fill": "#ffffff",
+        "fillAlpha": 0
+      },
+      "chat": {
+        "fill": "#282821",
+        "fillAlpha": 50
+      }
+    },
+    "fontColors": {
+      "tabs": {
+        "color": "#ececdf",
+        "alpha": 100
+      },
+      "heading": {
+        "color": "#fafaf6",
+        "alpha": 100
+      },
+      "subheading": {
+        "color": "#fafaf6",
+        "alpha": 100
+      },
+      "reading": {
+        "color": "#fafaf6",
+        "alpha": 100
+      }
+    },
+    "emerald": {
+      "accent": "#4f7a28",
+      "accentAlpha": 100,
+      "hover": "#ffffff",
+      "hoverAlpha": 100,
+      "light": "#ffffff",
+      "lightAlpha": 38,
+      "subtle": "#293f15",
+      "subtleAlpha": 100
+    },
+    "palette": {
+      "clay": "#c8c8a3",
+      "clayAlpha": 100,
+      "hover": "#a0a082",
+      "hoverAlpha": 100,
+      "light": "#293f15",
+      "lightAlpha": 100,
+      "subtle": "#c8c8a3",
+      "subtleAlpha": 13,
+      "main": "#fafaf6",
+      "mainAlpha": 100,
+      "muted": "#ececdf",
+      "mutedAlpha": 100,
+      "faint": "#e2e2ce",
+      "faintAlpha": 100,
+      "deep": "#fafaf6",
+      "deepAlpha": 100,
+      "canvas": "#6f7608",
+      "canvasAlpha": 5,
+      "glass": "#48483b",
+      "glassAlpha": 64
+    },
+    "logoUrl": "/visual-background/logo-54ec168b19b19810.png?v=1797695254",
+    "manuscripts": {
+      "bgUrl": "/visual-background/msbg-4b25af1cef19519d.jpg?v=1797280002",
+      "bgMode": "cover",
+      "bgSize": 150,
+      "bgOpacity": 12,
+      "bgBlur": 0,
+      "titleFont": "google:Kufam",
+      "titleSize": 20,
+      "titleColor": "#fafaf6"
+    }
+  },
+  "colors": {
+    "--bg-canvas": "rgba(111, 118, 8, 0.05)",
+    "--text-main": "rgba(250, 250, 246, 1)",
+    "--accent-clay": "rgba(200, 200, 163, 1)",
+    "--accent-emerald": "rgba(79, 122, 40, 1)",
+    "--bg-surface": "rgba(72, 72, 59, 1)",
+    "--bg-surface-hover": "rgba(41, 63, 21, 0.49)",
+    "--bg-muted": "rgba(41, 63, 21, 0.49)",
+    "--border-subtle": "rgba(212, 212, 183, 0.35)",
+    "--border-hover": "rgba(79, 122, 40, 0.19)",
+    "--text-muted": "rgba(236, 236, 223, 1)",
+    "--text-light": "rgba(226, 226, 206, 1)",
+    "--accent-light": "rgba(41, 63, 21, 1)",
+    "--accent-hover": "rgba(160, 160, 130, 1)",
+    "--accent-subtle": "rgba(200, 200, 163, 0.13)",
+    "--emerald-light": "rgba(255, 255, 255, 0.38)",
+    "--emerald-subtle": "rgba(41, 63, 21, 1)",
+    "--emerald-hover": "rgba(255, 255, 255, 1)",
+    "--ink-deep": "rgba(250, 250, 246, 1)",
+    "--mark-gold": "#A47A2A",
+    "--shadow-sm": "none",
+    "--shadow-md": "none",
+    "--shadow-lg": "none",
+    "--glass": "rgba(72, 72, 59, 0.64)",
+    "--wash-a": "rgba(200, 200, 163, 0.1)",
+    "--wash-b": "rgba(79, 122, 40, 0.09)",
+    "--veil": "rgba(255, 255, 255, 0.28)",
+    "--btn-text": "rgba(28, 22, 17, 1)",
+    "--font-amiri": "\"Amiri\", \"Lotus Linotype\", \"Traditional Arabic\", serif",
+    "--font-naskh": "\"Noto Naskh Arabic\", \"Amiri\", \"Lotus Linotype\", serif",
+    "--font-ui": "\"Amiri\", \"Noto Naskh Arabic\", \"Lotus Linotype\", serif",
+    "--font-heading": "\"Tajawal\", \"Noto Naskh Arabic\", sans-serif",
+    "--font-app": "\"Amiri\", \"Noto Naskh Arabic\", serif",
+    "--font-reading": "\"Amiri\", \"Noto Naskh Arabic\", serif",
+    "--radius-sm": "6px",
+    "--radius-md": "6px",
+    "--radius-lg": "6px",
+    "--radius-pill": "6px",
+    "--transition-fast": "0.18s ease",
+    "--transition-normal": "0.32s cubic-bezier(0.16, 1, 0.3, 1)",
+    "--icon-size": "18px",
+    "--btn-bg": "rgba(193, 193, 151, 1)",
+    "--lab-page-bg": "rgba(40, 40, 33, 1)",
+    "--lab-page-shield": "rgba(40, 40, 33, 1)",
+    "--lab-page-image": "url(\"/visual-background/bg-5af6f9b46da9d149.png?v=1797695232\")",
+    "--lab-image-opacity": "0.1",
+    "--lab-image-size": "contain",
+    "--lab-image-blur": "0px",
+    "--lab-btn-fill": "rgba(193, 193, 151, 1)",
+    "--lab-btn-text": "rgba(28, 22, 17, 1)",
+    "--lab-btn2-fill": "rgba(111, 118, 8, 1)",
+    "--lab-btn2-text": "rgba(255, 255, 255, 1)",
+    "--lab-btn2-border": "rgba(255, 255, 255, 1)",
+    "--lab-btn2-width": "1px",
+    "--lab-light-border": "rgba(212, 212, 183, 0.35)",
+    "--lab-light-width": "1px",
+    "--lab-mid-border": "rgba(79, 122, 40, 0.19)",
+    "--lab-mid-width": "1px",
+    "--lab-dark-bg": "rgba(72, 72, 59, 1)",
+    "--lab-dark-border": "rgba(128, 159, 100, 1)",
+    "--lab-dark-width": "1px",
+    "--lab-header-bg": "rgba(255, 255, 255, 0)",
+    "--lab-chat-bg": "rgba(40, 40, 33, 0.5)",
+    "--lab-color-tabs": "rgba(236, 236, 223, 1)",
+    "--lab-color-heading": "rgba(250, 250, 246, 1)",
+    "--lab-color-sub": "rgba(250, 250, 246, 1)",
+    "--lab-color-reading": "rgba(250, 250, 246, 1)",
+    "--text-passage-size": "19px",
+    "--font-tabs": "\"Almarai\", \"Noto Naskh Arabic\", sans-serif",
+    "--font-tabs-size": "14px",
+    "--font-subheading": "\"Noto Kufi Arabic\", \"Noto Naskh Arabic\", sans-serif"
+  }
+}
